@@ -1,0 +1,387 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.top-menu .container {
+    padding-top: 50px;
+    padding-bottom: 75px;
+}
+
+.top-menu {
+    color: #3d2513;
+    background: url(image/slider-bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.top-menu .slide-right img {
+    width: 90%;
+}
+
+.top-menu a {
+    text-decoration: none;
+    color: #3d2513;
+}
+
+.top-menu .logo-column img {
+    width: 30%;
+}
+
+.top-menu .menu-top {
+    text-align: right;
+    padding-right: 31px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+}
+
+.top-menu .menu-top span {
+    padding-left: 10px;
+    position: relative;
+    top: -10px;
+    text-transform: capitalize;
+}
+
+.top-menu .menu-bottom {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.top-menu .menu-bottom li {
+    list-style: none;
+    display: inline-block;
+    padding: 30px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.top-menu .menu-bottom li:last-child {
+    padding-left: 0;
+}
+
+.top-menu .nav-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.top-menu .menu-column {
+    text-align: right;
+}
+
+.top-menu .slide {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 70px;
+}
+
+.top-menu .slide .slide-right {
+    text-align: center;
+}
+
+.top-menu .slide .slide-left {
+    padding-top: 30px;
+}
+
+.top-menu .slide .slide-left span {
+    border: 2px dashed;
+    text-align: center;
+    padding: 10px 10px;
+    font-size: 24px;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.top-menu .slide .slide-left h1,
+h2,
+span {
+    text-transform: uppercase;
+    padding-top: 10px;
+}
+
+
+
+.top-menu .slide .slide-left h1 {
+    font-size: 114px;
+    font-family: "Alfa Slab One", serif;
+    font-weight: 400;
+}
+
+.top-menu .slide .slide-left h2 {
+    line-height: 0.4;
+    font-size: 56px;
+    font-family: "Alfa Slab One", serif;
+    font-weight: 400;
+}
+
+
+
+.dish .row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 40px;
+    padding-top: 78px;
+    font-family: "Bebas Neue", sans-serif;
+    color: white;
+}
+
+.dish .row h2,h3{
+padding-left: 30px;
+padding-top: 30px;
+
+}
+.dish .row h2{
+    font-size: 50px;
+    line-height: 47px;
+}
+
+.dish .caption{
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
+
+.dish .flex-column,
+.dish .more-fun,
+.dish .chilli{
+    position: relative;
+}
+
+.dish img{
+    width: 100%;
+}
+.dish .chilli{
+    margin-top: 36px;
+}
+
+
+
+.form-section {
+    padding-bottom: 50px;
+    padding-top: 50px;
+    
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.form-sub-title {
+    font-size: 18px;
+    letter-spacing: 2px;
+    color: #3d2514;
+    margin-bottom: 5px;
+    font-weight: 700;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.form-title {
+    font-family: "Alfa Slab One", serif;
+    font-size: 55px;
+    letter-spacing: 5px;
+    color: #3d2514;
+}
+
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0 50px;
+    position: relative;
+    z-index: 2; 
+}
+.form-page {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 650px;
+    width: 100%;
+}
+
+.form-page input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    color: black;
+    outline: none;
+    box-sizing: border-box;
+}
+.form-section .button{
+    color: white;
+    background: red;
+    border: none;
+}
+
+
+.form-page input::placeholder,
+.form-page input[type="date"],
+.form-page input[type="time"] {
+    color: #888;
+    text-transform: uppercase;
+}
+
+.form-page-container.image-left {
+    top: -20px;    
+    left: -100px;  
+    width: 250px;
+    transform: rotate(-15deg); 
+}
+
+.form-page .image-sauce {
+    top: 100px;   
+    width: 70px;
+}
+
+.form-page-container .image-right {
+    top: 50px;     
+    right: -120px; 
+}
+
+
+
+.menu-section .header{
+    text-align: center;
+    
+}
+.menu-section{
+    padding-top: 72px;
+    padding-bottom: 50px;
+}
+
+.menu-section .header #fisrt-p {
+    background-color: rgb(255, 193, 53);
+    display: inline-block;
+    padding: 3px 17px;
+    text-transform: uppercase;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 25px;
+    font: bold;
+}
+
+.menu-section .header h2 {
+    font-family: "Alfa Slab One", serif;
+    font-size: 50px;
+    color: #3d2514;
+}
+
+.menu-section .row  {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+
+.menu-section .food-1, .food-2,.food-3 {
+    text-align: center;
+}
+
+.menu-section p {
+    padding-bottom: 32px;
+}
+
+.menu-section a {
+    font-family: "Alfa Slab One", serif;
+    background-color: #bf2222;
+    display: inline-block;
+    text-decoration: none;
+    padding: 13px 18px;
+    color: white;
+}
+
+
+
+.events-section {
+    padding: 80px 20px;
+}
+
+.events-card {
+    max-width: 1350px;
+    margin: 0 auto;
+    display: flex;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.events-text-content {
+    flex: 1;
+    padding: 60px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.events-sub-title {
+    font-size: 22;
+    letter-spacing: 2px;
+    color: black;
+    margin-bottom: 5px;
+    font-weight: 700;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.events-title {
+    font-family: "Alfa Slab One", serif;
+    font-size: 40px;
+    letter-spacing: 1px;
+   color: #3d2514;
+    margin-bottom: 20px;
+}
+
+.events-description {
+    font-size: 20px;
+    line-height: 1.6;
+    color: black;
+    margin-bottom: 30px;
+}
+
+
+
+.events-image-content img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.footer-section .container{
+    background: url(image/footer-bg.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-top:50px;
+    padding-bottom:50px ;
+}
+.footer-section .row{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    color: white;
+    column-gap: 23px;
+}
+
+.footer-section .flex-column-2 a{
+    color: white;
+    text-decoration: none;
+    text-align: center;
+}
+
+.footer-section p{
+    margin-left: 40px;
+}
+
+.footer-section .flex-column-2 {
+    text-align: center;
+    padding-top: 199px;
+    font-family: "Bebas Neue", sans-serif;
+}
+.footer-section .flex-column-2 img{
+    display: flex;
+    justify-content: right;
+
+}
